@@ -7,6 +7,9 @@ import { BooksModule } from './books/books.module.js';
 import { GenresModule } from './genres/genres.module.js';
 import { AuthModule } from './auth/auth.module.js';
 import { PrismaModule } from './prisma/prisma.module.js';
+import { BorrowRequestsModule } from './borrow-requests/borrow-requests.module.js';
+import { BookingsModule } from './bookings/bookings.module.js';
+import { SpacesModule } from './spaces/spaces.module.js';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
@@ -25,6 +28,9 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
     GenresModule,
     AuthModule,
     PrismaModule,
+    BorrowRequestsModule,
+    BookingsModule,
+    SpacesModule,
   ],
   controllers: [AppController],
   providers: [AppService],

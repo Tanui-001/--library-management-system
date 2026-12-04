@@ -70,6 +70,29 @@ async function main() {
     },
   });
 
+  // 4. Seed Spaces
+  await prisma.space.upsert({
+    where: { name: 'Study Room A' },
+    update: {},
+    create: {
+      name: 'Study Room A',
+      capacity: 6,
+      description: 'Quiet group study room with whiteboard',
+      location: '2nd Floor, East Wing',
+    },
+  });
+
+  await prisma.space.upsert({
+    where: { name: 'Quiet Pod 1' },
+    update: {},
+    create: {
+      name: 'Quiet Pod 1',
+      capacity: 1,
+      description: 'Individual sound-insulated reading pod',
+      location: '1st Floor, North Corner',
+    },
+  });
+
   console.log('Seed completed successfully.');
 }
 
